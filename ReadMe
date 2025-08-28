@@ -1,0 +1,9 @@
+Username: admin 
+Password: admin
+
+Sample data has attached which was taken during dev test
+
+Backend: 
+1. replace your db connection string
+2. Run Migration for db creation and initial data seed
+3. Project has created with .net 5
